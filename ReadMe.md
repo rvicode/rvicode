@@ -8,7 +8,7 @@
 Building scalable and beautiful mobile experiences with Flutter
 </p>
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=20&duration=3000&pause=1000&color=61DAFB&center=true&vCenter=true&width=500&lines=Flutter+Developer;Mobile+Engineer;Clean+Architecture+Enthusiast;UI%2FUX+Focused+Developer"/>
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=20&duration=3000&pause=1000&color=61DAFB&center=true&vCenter=true&width=500&lines=Mobile+Engineer;Clean+Architecture+Enthusiast;UI%2FUX+Focused+Developer"/>
 
 </div>
 
